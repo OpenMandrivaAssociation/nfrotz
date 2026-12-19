@@ -1,7 +1,7 @@
 Summary:	Z-machine interpreter for Interactive Fiction games, with support for Unicode
 Name:		nfrotz
 Version:	0.3.3
-Release:	5
+Release:	6
 License:	GPLv2+
 Group:		Games/Other
 Url:		https://www.stanford.edu/~mcmartin/if/
@@ -41,7 +41,7 @@ if present.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch0 -p1
+%patch 0 -p1
 
 perl -pi -e "s|/lib/|/%{_lib}/|" configure
 
